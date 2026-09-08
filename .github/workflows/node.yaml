@@ -43,6 +43,11 @@ jobs:
           yarn build
         env:
           CI: true
+      - name: Run tests
+        run: |
+          node --test test/*.test.mjs
+        env:
+          CI: true
       - name: Run lint
         run: |
           yarn lint
